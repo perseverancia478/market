@@ -1,0 +1,7 @@
+{
+  "name": "Market Inventory API",
+  "version": "1.0.0",
+  "description": "API for managing inventory and sales",
+  "title": "Market API",
+  "url": "http://localhost:3000"
+}
